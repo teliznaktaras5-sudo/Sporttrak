@@ -1,0 +1,16 @@
+/.phpunit.cache
+/.phpunit.result.cache
+/.env
+/.env.backup
+/.env.production
+.phpactor.yml
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+/.idea
+/.vscode
+.DS_Store
